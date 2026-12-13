@@ -1,16 +1,27 @@
-# React + Vite
+# Sistema Web de Gestión de Eventos Universitarios
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicación web desarrollada en **React** para la gestión integral de eventos académicos y registro de participantes universitarios.
 
-Currently, two official plugins are available:
+## Tecnologías Utilizadas
+* **Frontend:** React, React Router DOM, Bootstrap 5
+* **Consumo de API:** Axios
+* **Backend Simulado:** JSON Server (`db.json`)
+* **Testing:** Jest y React Testing Library
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Instalación y Ejecución Local
+1. Instalar dependencias:
+   ```bash
+   npm install
+   ```
+2. Iniciar el servidor API simulado (puerto 3001):
+   ```bash
+   npm run server
+   ```
+3. Iniciar la aplicación web en modo desarrollo:
+   ```bash
+   npm run dev
+   ```
+4. Ejecutar las pruebas unitarias:
+   ```bash
+   npx jest
+   ```
