@@ -1,0 +1,38 @@
+{
+  "eventos": [
+    {
+      "id": "1",
+      "titulo": "Hackathon de Innovación Tecnológica",
+      "fecha": "2026-12-20",
+      "lugar": "Auditorio Principal - Campus",
+      "capacidad": 100,
+      "categoria": "Tecnología",
+      "descripcion": "Competencia de desarrollo de software de 24 horas para estudiantes."
+    },
+    {
+      "id": "2",
+      "titulo": "Seminario de Ciberseguridad e IAAA",
+      "fecha": "2026-12-22",
+      "lugar": "Sala de Conferencias B",
+      "capacidad": 60,
+      "categoria": "Seguridad Informática",
+      "descripcion": "Charla sobre Identificación, Autenticación, Autorización y Auditoría."
+    }
+  ],
+  "participantes": [
+    {
+      "id": "1",
+      "nombre": "Carlos Mendoza",
+      "correo": "cmendoza@universidad.edu.pe",
+      "codigo": "U20231045",
+      "eventoId": "1"
+    },
+    {
+      "id": "2",
+      "nombre": "Lucía Fernández",
+      "correo": "lfernandez@universidad.edu.pe",
+      "codigo": "U20232089",
+      "eventoId": "2"
+    }
+  ]
+}
